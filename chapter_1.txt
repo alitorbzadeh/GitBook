@@ -1,1 +1,2 @@
 this chapter is about firt part for git such as Main topics.
+this part teaches main consepts.
