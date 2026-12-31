@@ -10,3 +10,6 @@ git commit -m -a
 
 first command is about the status of working tree
 second command is about staging the changes.
+
+git add -A
+git commit without -m is equal with vs code.
