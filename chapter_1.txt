@@ -6,3 +6,7 @@ fitst command for today is:
 git status
 git add file_name
 git commit -m -a
+
+
+first command is about the status of working tree
+second command is about staging the changes.
