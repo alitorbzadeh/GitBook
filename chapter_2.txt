@@ -1,2 +1,9 @@
 this chapter is about remotes and branches.
 for start bfor next section we will teach branches.
+
+
+git remote show ==> this command show all remote info in .git/config.
+
+git remote add origin main  [ssh-addrerss].
+
+git push origin.
