@@ -7,3 +7,8 @@ git remote show ==> this command show all remote info in .git/config.
 git remote add origin main  [ssh-addrerss].
 
 git push origin.
+
+======================
+git branch -v ==> gives info about branches
+git chackout/switch branch_name
+git checkout -b [branch name]
