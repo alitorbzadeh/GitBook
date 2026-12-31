@@ -1,2 +1,5 @@
 this part is about pull requests.
 LETS STATRT WITH PULL REQUEST.
+
+
+ithink at this stage is not suitable work on pull requests.
